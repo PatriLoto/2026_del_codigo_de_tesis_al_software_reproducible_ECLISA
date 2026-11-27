@@ -5,7 +5,7 @@
 Patricia Andrea Loto · 24 de noviembre de 2026 · Pre-evento ECLISA
 
 <p>
-  <a href="https://github.com/USUARIO/NOMBRE-REPO/raw/main/slides/presentacion.pdf">
+  <a href="https://github.com/PatriLoto/2026_del_codigo_de_tesis_al_software_eclisa/raw/main/slides/presentacion.pdf">
     <img src="https://img.shields.io/badge/Descargar_las_slides-PDF-FFDD00?style=for-the-badge&labelColor=274185" alt="Descargar las slides en PDF">
   </a>
 </p>
